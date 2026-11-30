@@ -1,0 +1,17 @@
+# Datasets
+data/raw/
+data/processed/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
+
+# Environment variables
+.env
+
+# Notebook checkpoints
+.ipynb_checkpoints/

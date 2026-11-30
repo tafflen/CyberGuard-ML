@@ -1,0 +1,7 @@
+model,scenario_1_recall,scenario_1_support,scenario_2_recall,scenario_2_support,scenario_3_recall,scenario_3_support
+Rule Baseline (99th Pct),0.0,32,0.0,508,0.0,2
+Logistic Regression (Model B),0.1875,32,0.2952755905511811,508,0.0,2
+LightGBM (Model A),0.46875,32,0.41732283464566927,508,0.5,2
+LightGBM (Model B),0.6875,32,0.5433070866141733,508,0.5,2
+Random Forest (Model B),0.4375,32,0.7066929133858267,508,0.5,2
+Isolation Forest (Model B),0.1875,32,0.001968503937007874,508,1.0,2
