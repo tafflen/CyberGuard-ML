@@ -1,17 +1,37 @@
-# Datasets
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Raw dataset - DO NOT PUSH
 data/raw/
+
+# Generated processed datasets
 data/processed/
+
+# Trained model artifacts (generated locally)
+models/*.joblib
+
+# Generated evaluation outputs
+outputs/
 
 # Python cache
 __pycache__/
+*.py[cod]
+.pytest_cache/
 *.pyc
+
 
 # Virtual environments
 venv/
 .venv/
+env/
+
+# IDE and system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
 
 # Environment variables
 .env
-
-# Notebook checkpoints
-.ipynb_checkpoints/
+.env.*
+!.env.example
